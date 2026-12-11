@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 628" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1200" height="628" fill="#eaf2f8"/>
+  <rect x="0" y="0" width="1200" height="84" fill="#12304f"/>
+  <text x="600" y="55" text-anchor="middle" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="3">MAJOR INCIDENT MANAGEMENT</text>
+
+  <!-- wall screen -->
+  <rect x="300" y="108" width="600" height="250" rx="14" fill="#1b1f2a" stroke="#0b0d13" stroke-width="6"/>
+  <rect x="320" y="126" width="270" height="86" rx="10" fill="#d62828"/>
+  <text x="455" y="185" text-anchor="middle" font-size="52" font-weight="900" fill="#fff">SEV 1</text>
+  <circle cx="660" cy="170" r="42" fill="#fff" stroke="#f4c430" stroke-width="6"/>
+  <line x1="660" y1="170" x2="660" y2="142" stroke="#12304f" stroke-width="5" stroke-linecap="round"/>
+  <line x1="660" y1="170" x2="682" y2="178" stroke="#d62828" stroke-width="5" stroke-linecap="round"/>
+  <text x="780" y="160" font-size="18" fill="#9fb3c8">ERROR RATE</text>
+  <text x="780" y="195" font-size="34" font-weight="800" fill="#ff5a5a">40%</text>
+  <polyline points="330,342 400,336 470,326 540,300 610,306 680,262 750,270 820,232 880,226" fill="none" stroke="#ff5a5a" stroke-width="5" stroke-linejoin="round"/>
+  <polyline points="330,236 420,250 500,262 580,290 660,306 740,322 820,334 880,340" fill="none" stroke="#2ec4b6" stroke-width="5" stroke-linejoin="round" opacity="0"/>
+
+  <!-- table -->
+  <rect x="120" y="470" width="960" height="26" rx="8" fill="#8d6e53"/>
+  <rect x="190" y="496" width="22" height="100" fill="#6b523e"/>
+  <rect x="988" y="496" width="22" height="100" fill="#6b523e"/>
+
+  <!-- phone with bridge -->
+  <rect x="670" y="446" width="76" height="24" rx="6" fill="#2b2b2b"/>
+  <circle cx="690" cy="440" r="9" fill="#2ec4b6"/><circle cx="708" cy="436" r="9" fill="#f4c430"/><circle cx="726" cy="440" r="9" fill="#2ec4b6"/>
+  <text x="708" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#12304f">BRIDGE OPEN</text>
+
+  <!-- sticky note -->
+  <g transform="rotate(5 1010 190)">
+    <rect x="940" y="140" width="140" height="100" fill="#ffe66d" stroke="#d4b100" stroke-width="2"/>
+    <text x="1010" y="178" text-anchor="middle" font-size="17" font-weight="700" fill="#333">Restore first.</text>
+    <text x="1010" y="204" text-anchor="middle" font-size="17" font-weight="700" fill="#333">Root cause</text>
+    <text x="1010" y="228" text-anchor="middle" font-size="17" font-weight="700" fill="#333">later.</text>
+  </g>
+
+  <!-- manager (center) -->
+  <g>
+    <rect x="552" y="372" width="96" height="100" rx="16" fill="#12304f"/>
+    <polygon points="600,372 588,392 600,440 612,392" fill="#fff"/>
+    <polygon points="600,380 594,392 600,430 606,392" fill="#d62828"/>
+    <circle cx="600" cy="332" r="38" fill="#f1c6a0" stroke="#7a5a3a" stroke-width="3"/>
+    <path d="M562 326 q38 -44 76 0" fill="#3b2a1e"/>
+    <path d="M560 332 q-4 -52 40 -50 q44 -2 40 50" fill="none" stroke="#222" stroke-width="7" stroke-linecap="round"/>
+    <rect x="552" y="326" width="14" height="26" rx="6" fill="#222"/>
+    <path d="M556 350 q10 24 34 24" fill="none" stroke="#222" stroke-width="4"/>
+    <circle cx="587" cy="332" r="4.5" fill="#222"/><circle cx="613" cy="332" r="4.5" fill="#222"/>
+    <path d="M588 350 q12 9 24 0" fill="none" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+    <!-- pointing arm -->
+    <path d="M648 392 L720 330" stroke="#12304f" stroke-width="22" stroke-linecap="round"/>
+    <circle cx="726" cy="324" r="12" fill="#f1c6a0" stroke="#7a5a3a" stroke-width="2"/>
+  </g>
+
+  <!-- speech bubble -->
+  <g>
+    <rect x="690" y="372" width="0" height="0"/>
+    <path d="M150 140 h250 a18 18 0 0 1 18 18 v60 a18 18 0 0 1 -18 18 h-160 l-40 34 l8 -34 h-58 a18 18 0 0 1 -18 -18 v-60 a18 18 0 0 1 18 -18z" fill="#fff" stroke="#12304f" stroke-width="4" transform="translate(-10,0) scale(0.9) translate(0,0)" opacity="0"/>
+    <path d="M60 128 h210 a16 16 0 0 1 16 16 v56 a16 16 0 0 1 -16 16 h-120 l-56 36 l12 -36 h-42 a16 16 0 0 1 -16 -16 v-56 a16 16 0 0 1 16 -16z" fill="#fff" stroke="#12304f" stroke-width="4"/>
+    <text x="165" y="168" text-anchor="middle" font-size="22" font-weight="800" fill="#12304f">Next update:</text>
+    <text x="165" y="196" text-anchor="middle" font-size="24" font-weight="900" fill="#d62828">15:30</text>
+  </g>
+
+  <!-- engineers -->
+  <!-- left 1 -->
+  <g>
+    <rect x="165" y="432" width="110" height="38" rx="5" fill="#9aa5b1"/>
+    <rect x="178" y="408" width="84" height="26" rx="3" fill="#2ec4b6"/>
+    <rect x="182" y="360" width="76" height="60" rx="14" fill="#e07a5f"/>
+    <circle cx="220" cy="332" r="32" fill="#e9bf96" stroke="#7a5a3a" stroke-width="3"/>
+    <path d="M190 326 q30 -34 60 0" fill="#1f1a17"/>
+    <circle cx="208" cy="334" r="4" fill="#222"/><circle cx="232" cy="334" r="4" fill="#222"/>
+    <path d="M210 350 q10 -6 20 0" fill="none" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+    <path d="M252 318 q8 14 0 22 q-8 -8 0 -22z" fill="#6ec1ff"/>
+  </g>
+  <!-- left 2 -->
+  <g>
+    <rect x="335" y="432" width="110" height="38" rx="5" fill="#9aa5b1"/>
+    <rect x="348" y="408" width="84" height="26" rx="3" fill="#f4c430"/>
+    <rect x="352" y="360" width="76" height="60" rx="14" fill="#3d5a80"/>
+    <circle cx="390" cy="332" r="32" fill="#c68b59" stroke="#6b4423" stroke-width="3"/>
+    <path d="M360 326 q30 -30 60 0 l-4 -6 q-26 -22 -52 0z" fill="#111"/>
+    <rect x="372" y="326" width="16" height="12" rx="3" fill="none" stroke="#111" stroke-width="3"/><rect x="394" y="326" width="16" height="12" rx="3" fill="none" stroke="#111" stroke-width="3"/>
+    <path d="M382 350 h16" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- right 1 with coffee -->
+  <g>
+    <rect x="755" y="432" width="110" height="38" rx="5" fill="#9aa5b1"/>
+    <rect x="768" y="408" width="84" height="26" rx="3" fill="#2ec4b6"/>
+    <rect x="772" y="360" width="76" height="60" rx="14" fill="#6a994e"/>
+    <circle cx="810" cy="332" r="32" fill="#f1c6a0" stroke="#7a5a3a" stroke-width="3"/>
+    <path d="M780 322 q30 -38 60 0 q-30 -12 -60 0z" fill="#b5651d"/>
+    <circle cx="798" cy="334" r="4" fill="#222"/><circle cx="822" cy="334" r="4" fill="#222"/>
+    <path d="M800 350 q10 6 20 0" fill="none" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+    <rect x="866" y="402" width="26" height="30" rx="4" fill="#fff" stroke="#12304f" stroke-width="3"/>
+    <path d="M892 410 q12 4 0 14" fill="none" stroke="#12304f" stroke-width="3"/>
+    <path d="M873 394 q-4 -8 2 -12 M883 394 q-4 -8 2 -12" stroke="#9aa5b1" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- right 2 -->
+  <g>
+    <rect x="925" y="432" width="110" height="38" rx="5" fill="#9aa5b1"/>
+    <rect x="938" y="408" width="84" height="26" rx="3" fill="#d62828"/>
+    <rect x="942" y="360" width="76" height="60" rx="14" fill="#7b2cbf"/>
+    <circle cx="980" cy="332" r="32" fill="#8d5524" stroke="#4a2c10" stroke-width="3"/>
+    <path d="M950 322 q30 -36 60 0 q-30 -14 -60 0z" fill="#111"/>
+    <circle cx="968" cy="334" r="4" fill="#fff"/><circle cx="992" cy="334" r="4" fill="#fff"/>
+    <circle cx="968" cy="334" r="2" fill="#111"/><circle cx="992" cy="334" r="2" fill="#111"/>
+    <path d="M970 352 q10 -4 20 0" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <text x="600" y="610" text-anchor="middle" font-size="20" font-weight="700" fill="#12304f">Two jobs in parallel: restore service, and manage everyone who isn't.</text>
+</svg>
