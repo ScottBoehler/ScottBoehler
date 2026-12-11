@@ -329,6 +329,8 @@ Without this handoff, the same incident returns under a new number. The [Problem
 
 ### The Post-Incident Review — The MIM's Part
 
+The full review process, including preparation, facilitation and action tracking, is in the [Post-Incident Review Template & Facilitation Guide](https://github.com/ScottBoehler/ScottBoehler/blob/main/Post_Incident_Review_Guide.md).
+
 The MIM's contribution to the review is the timeline, the decision log, and an honest assessment of the *response* — separate from the cause. Questions the MIM should bring:
 
 - How long from first symptom to detection? To declaration? To the right people on the bridge?
